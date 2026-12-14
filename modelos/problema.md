@@ -1,0 +1,16 @@
+# Problema: <título curto>
+- **Quem trouxe:** <cargo, área> · **Data:** <data> · **Caminho:** via rápida | completo
+- **A ideia como chegou:** "<palavras da pessoa>"
+- **O problema real (em 2 linhas):**
+- **Quem sofre (lado):** funcionário | empresa contratante | terceirizada | trabalhador terceirizado · quantos
+- **Como é hoje (passo a passo):** 1. ... 2. ...
+- **Quanto custa:** tempo por vez · frequência · retrabalho · erros
+- **Último caso real:**
+- **Quem pede ou cobra:**
+- **De onde vem a informação:**
+- **Volume:** empresas · terceirizados · casos por mês
+- **Risco ou prazo:**
+- **Dado sensível:**
+- **Como saber que resolveu:**
+- **Mapa de cobertura:** item: claro | parcial | faltando
+- **[PRECISA ESCLARECER]:**

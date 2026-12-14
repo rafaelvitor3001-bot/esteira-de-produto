@@ -1,0 +1,23 @@
+# Protótipo: e-mail semanal de ASO a vencer para o gestor da contratante
+- **Link:** não há (ambiente sem protótipo clicável; descrito em texto) · **Dado:** fictício (Cliente A; Terceirizadas B, D, E; R. Alves, M. Souza, J. Lima, C. Prado, A. Nunes; datas de 2027)
+- **Telas:**
+  - **E-mail ao gestor da contratante:**
+    - Assunto: "ASOs vencidos e a vencer · Cliente A · semana de 01/03/2027".
+    - Abertura direta com a orientação "Priorize os vencidos e cobre a renovação dos demais com a terceirizada."
+    - Bloco "Já vencidos" no topo.
+    - Bloco "A vencer até 07/04/2027", ordenado por prazo (ajustado, quando houver).
+    - Colunas: nome completo, função, terceirizada, validade (com prazo, quando diferente).
+    - Rodapé com o e-mail geral da equipe de gestão de terceiros.
+  - **Aviso interno (só quando há problema):**
+    - Vai para a analista e para o e-mail geral da equipe (R20).
+    - Traz os nomes das contratantes sem gestor cadastrado, com endereço inválido ou que não receberam até 12h.
+    - Nenhum nome de trabalhador.
+  - **Se o gerente aprovar E11 (b):** o aviso interno ganha uma parte "Afastados com ASO vencido ou a vencer: confira se já voltaram", com nome, terceirizada, contratante e validade. Sem motivo do afastamento. Ainda não mostrado à analista; ela descreveu o uso em 2026-12-14.
+- **Validado pelo funcionário (2026-12-12):** as 4 colunas, a ordem (vencidos no topo, depois por prazo), o aviso de erro, o contato geral no rodapé, o limite de 12h para novas tentativas.
+- **Pedidos de mudança:**
+  - Nome completo no e-mail real (para o gestor não confundir pessoas).
+  - Tirar a frase "lista automática".
+  - Incluir a frase de orientação.
+  - Ordenar pelo prazo ajustado.
+  - Avisos internos também para o e-mail geral da equipe (2026-12-14).
+- **Regras novas que o protótipo revelou:** R17 a R19, E7 (detalhada) e E10 (reenvio por contratante), gravadas em regras-e-excecoes.md. Na revisão do dev: R20 e E11.
